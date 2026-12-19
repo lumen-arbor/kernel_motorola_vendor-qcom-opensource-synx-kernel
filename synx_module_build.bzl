@@ -131,7 +131,7 @@ def define_target_variant_modules(target, variant, registry, modules, config_opt
     pkg_files(
         name = kernel_build + "_dist_files",
         srcs = [":{}_modules".format(kernel_build)],
-        visibility = ["//visibility:private"],
+        visibility = ["//soc-repo:__pkg__"],
         strip_prefix = strip_prefix.files_only(),
     )
 
