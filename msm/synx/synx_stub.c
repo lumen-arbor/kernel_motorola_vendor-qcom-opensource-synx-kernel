@@ -16,8 +16,8 @@
 
 struct synx_interface_device *synx_dev;
 
-struct synx_hwfence_interops hwfence_shared_ops = { NULL };
-struct synx_hwfence_interops synx_shared_ops = { NULL };
+struct synx_hwfence_interops hwfence_shared_ops;
+struct synx_hwfence_interops synx_shared_ops;
 
 static const struct file_operations synx_fops = {
 	.owner = THIS_MODULE,
