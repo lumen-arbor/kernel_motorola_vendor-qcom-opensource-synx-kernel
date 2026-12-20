@@ -5,6 +5,14 @@ package(
 )
 
 load("//build/kernel/kleaf:kernel.bzl", "ddk_headers")
+load("@rules_devicetree//devicetree:devicetree_library.bzl", "devicetree_library")
+
+devicetree_library(
+    name = "synx_dt_headers",
+    hdrs = ["dt-bindings/ipclite-signals.h"],
+    includes = ["."],
+    visibility = ["//vendor/qcom/opensource/synx-devicetree:__pkg__"],
+)
 
 driver_header_globs = [
     "include/uapi/synx/**/*.h",
